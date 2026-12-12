@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silva &amp; Iwanaga | Sociedade de Advogados</title>
+  <meta name="description" content="Silva & Iwanaga Sociedade de Advogados. Assessoria jurídica estratégica, com atuação em Direito Imobiliário, Empresarial, Civil, Contratos e outras áreas. Jundiaí, SP.">
+  <meta name="theme-color" content="#101d2a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Silva & Iwanaga | Sociedade de Advogados">
+  <meta property="og:description" content="Experiência jurídica, visão estratégica e atendimento próximo.">
+  <meta property="og:url" content="https://www.silvaeiwanaga.com.br/">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #142331;
+      --ink-2: #203545;
+      --blue: #294d61;
+      --teal: #4d8582;
+      --mint: #dce9e5;
+      --sand: #e9e3d8;
+      --paper: #f6f7f5;
+      --white: #fff;
+      --text: #263541;
+      --muted: #66747d;
+      --accent: #c18a58;
+      --display: 'DM Serif Display', Georgia, serif;
+      --body: 'Manrope', Arial, sans-serif;
+      --max: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; color: var(--text); background: var(--paper); font: 16px/1.7 var(--body); -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--teal); font-size: .73rem; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+    .eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--accent); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-weight: 400; }
+    h1, h2 { font-family: var(--display); }
+    h2 { color: var(--ink); font-size: clamp(2.5rem, 5vw, 4.3rem); line-height: 1.06; letter-spacing: -.025em; }
+    .section { padding: clamp(82px, 10vw, 142px) 0; }
+    .section-head { max-width: 720px; margin-bottom: 54px; }
+    .section-head h2 { margin: 18px 0; }
+    .section-head p { max-width: 610px; color: var(--muted); margin-bottom: 0; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 12px; min-height: 54px; padding: 0 25px; border: 1px solid transparent; border-radius: 5px; text-decoration: none; font-size: .83rem; font-weight: 800; letter-spacing: .025em; transition: transform .25s, background .25s, color .25s; }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary { color: #fff; background: var(--teal); }
+    .btn-primary:hover { background: #3d706e; }
+    .btn-light { color: var(--ink); background: #fff; }
+    .btn-outline { color: #fff; border-color: rgba(255,255,255,.55); background: transparent; }
+    .btn-outline:hover { color: var(--ink); background: #fff; }
+
+    /* Navegação */
+    .header { position: sticky; z-index: 50; top: 0; background: rgba(246,247,245,.94); backdrop-filter: blur(16px); }
+    .header-inner { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .brand { display: inline-flex; align-items: center; text-decoration: none; min-width: 205px; }
+    .brand img { width: auto; height: 58px; }
+    .brand-text { display: none; color: var(--ink); font: 1.55rem/1 var(--display); }
+    .brand-text small { display: block; margin-top: 7px; color: var(--muted); font: 700 .57rem var(--body); letter-spacing: .15em; text-transform: uppercase; }
+    .nav { display: flex; align-items: center; gap: clamp(17px, 2.3vw, 31px); }
+    .nav a { color: var(--ink); font-size: .77rem; font-weight: 800; text-decoration: none; transition: color .2s; }
+    .nav a:hover { color: var(--teal); }
+    .nav .nav-cta { padding: 13px 19px; color: #fff; background: var(--ink); border-radius: 4px; }
+    .menu-toggle { display: none; width: 46px; height: 46px; border: 0; border-radius: 4px; background: var(--mint); color: var(--ink); font-size: 1.5rem; cursor: pointer; }
+
+    /* A imagem de abertura cria profundidade sem pesar na leitura */
+    .hero { position: relative; min-height: min(820px, calc(100vh - 86px)); display: flex; align-items: center; overflow: hidden; color: #fff; background: var(--ink); isolation: isolate; }
+    .hero::before { content: ''; position: absolute; z-index: -2; inset: 0; background: url('images/hero-biblioteca.jpg') center 42% / cover no-repeat; transform: scale(1.04); }
+    .hero::after { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(9,23,34,.92) 0%, rgba(9,23,34,.72) 48%, rgba(9,23,34,.22) 100%), linear-gradient(0deg, rgba(9,23,34,.35), transparent 55%); }
+    .hero-content { width: min(760px, 100%); padding: 120px 0 165px; }
+    .hero .eyebrow { color: #d9c3a9; }
+    .hero h1 { margin: 25px 0 24px; font-size: clamp(3.6rem, 7.5vw, 7rem); line-height: .98; letter-spacing: -.035em; }
+    .hero h1 em { color: #d7b38f; font-weight: 400; }
+    .hero p { max-width: 570px; color: rgba(255,255,255,.82); font-size: clamp(1rem, 1.5vw, 1.18rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 36px; }
+    .hero-note { position: absolute; right: max(24px, calc((100vw - var(--max))/2)); bottom: 45px; color: rgba(255,255,255,.7); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; writing-mode: vertical-rl; }
+
+    /* Destaque de atendimento */
+    .intro-band { position: relative; z-index: 2; margin-top: -54px; }
+    .intro-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; padding: 35px clamp(25px, 5vw, 62px); border-radius: 8px; background: #fff; box-shadow: 0 24px 65px rgba(20,35,49,.12); }
+    .intro-card span { color: var(--teal); font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .intro-card h2 { margin: 7px 0 5px; font-size: clamp(1.8rem, 3vw, 2.55rem); }
+    .intro-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+    /* Escritório */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(45px, 8vw, 110px); }
+    .about-copy h2 { margin: 18px 0 25px; }
+    .about-copy .lead { color: var(--ink-2); font: clamp(1.45rem, 2.4vw, 2rem)/1.35 var(--display); }
+    .about-copy p:not(.lead) { color: var(--muted); }
+    .about-visual { position: relative; min-height: 570px; }
+    .about-visual img { position: absolute; inset: 0; width: 88%; height: 100%; object-fit: cover; border-radius: 7px; }
+    .about-visual::after { content: ''; position: absolute; right: 0; bottom: -28px; width: 48%; height: 48%; border: 1px solid var(--accent); border-radius: 7px; z-index: -1; }
+    .about-stamp { position: absolute; right: 0; top: 42px; width: 155px; height: 155px; display: grid; place-content: center; text-align: center; border-radius: 50%; color: #fff; background: var(--teal); box-shadow: 0 15px 35px rgba(20,35,49,.18); }
+    .about-stamp strong { font: 2.3rem var(--display); }
+    .about-stamp small { max-width: 100px; margin: 3px auto 0; font-size: .62rem; line-height: 1.4; letter-spacing: .1em; text-transform: uppercase; }
+
+    /* Foco imobiliário */
+    .focus { position: relative; overflow: hidden; color: #fff; background: var(--ink); isolation: isolate; }
+    .focus::before { content: ''; position: absolute; z-index: -2; inset: 0; background: url('images/card-area-atuacao.jpg') center / cover no-repeat; opacity: .22; transform: scale(1.06); }
+    .focus::after { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(105deg, rgba(13,29,42,.98), rgba(13,29,42,.84) 58%, rgba(13,29,42,.65)); }
+    .focus-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(40px, 8vw, 110px); }
+    .focus h2 { color: #fff; margin: 18px 0 25px; }
+    .focus .eyebrow { color: #d9c3a9; }
+    .focus-copy p { color: rgba(255,255,255,.75); }
+    .focus-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .focus-item { min-height: 160px; padding: 25px; border-radius: 7px; background: rgba(255,255,255,.08); backdrop-filter: blur(8px); }
+    .focus-item b { display: block; margin-bottom: 9px; color: #e0bd98; font: 1.35rem var(--display); }
+    .focus-item span { color: rgba(255,255,255,.78); font-size: .85rem; }
+
+    /* Áreas de atuação */
+    .areas-section { background: var(--mint); }
+    .areas-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+    .areas-layout .section-head { margin: 0; }
+    .areas-layout .section-head p { max-width: 400px; }
+    .areas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .area { min-height: 145px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; border-radius: 6px; background: rgba(255,255,255,.68); transition: transform .25s, background .25s; }
+    .area:hover { transform: translateY(-5px); background: #fff; }
+    .area small { color: var(--teal); font-size: .68rem; font-weight: 800; letter-spacing: .14em; }
+    .area strong { color: var(--ink); font: 1.35rem/1.2 var(--display); }
+
+    /* Sócios */
+    .partners-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 70px); }
+    .partner { display: grid; grid-template-columns: minmax(180px, .78fr) 1.22fr; gap: 28px; align-items: start; }
+    .partner-photo { position: relative; min-height: 370px; overflow: hidden; border-radius: 7px; background: var(--sand); }
+    .partner-photo img { width: 100%; height: 100%; min-height: 370px; object-fit: cover; filter: saturate(.78); }
+    .partner h3 { margin: 4px 0 8px; color: var(--ink); font: 1.8rem/1.12 var(--display); }
+    .partner .role { margin-bottom: 18px; color: var(--teal); font-size: .77rem; font-weight: 800; }
+    .partner p:last-child { margin-bottom: 0; color: var(--muted); font-size: .87rem; }
+
+    /* Imagem de transição */
+    .parallax-quote { min-height: 440px; display: grid; place-items: center; padding: 80px 24px; text-align: center; color: #fff; background: linear-gradient(rgba(14,31,44,.72), rgba(14,31,44,.72)), url('images/hero-biblioteca.jpg') center 55% / cover fixed; }
+    .parallax-quote blockquote { max-width: 850px; margin: 0; font: clamp(2.2rem, 4.5vw, 4rem)/1.15 var(--display); }
+    .parallax-quote p { margin: 25px 0 0; color: #dfc3a5; font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+
+    /* Localização e contato */
+    .location-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 45px; align-items: stretch; }
+    .location-card { padding: clamp(30px, 4vw, 48px); border-radius: 7px; color: #fff; background: var(--ink); }
+    .location-card h3 { margin: 15px 0 25px; font: 2rem/1.15 var(--display); }
+    .detail { margin: 0 0 20px; }
+    .detail small { display: block; margin-bottom: 4px; color: #a9c5c0; font-size: .68rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .detail a { color: #fff; text-decoration: none; }
+    .location-card .btn { margin-top: 15px; }
+    .map { min-height: 440px; overflow: hidden; border-radius: 7px; background: var(--sand); }
+    .map iframe { width: 100%; height: 100%; min-height: 440px; border: 0; filter: saturate(.7); }
+    .contact-section { color: #fff; background: var(--blue); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+    .contact-section h2 { color: #fff; margin: 18px 0 22px; }
+    .contact-section p { max-width: 520px; color: rgba(255,255,255,.75); }
+    .contact-details { display: grid; gap: 18px; margin-top: 32px; }
+    .contact-details a { color: #fff; text-decoration: none; }
+    .contact-box { padding: clamp(28px, 4vw, 48px); border-radius: 7px; background: rgba(255,255,255,.1); }
+    .contact-box h3 { margin-bottom: 12px; font: 1.8rem var(--display); }
+    .contact-box p { margin-bottom: 24px; font-size: .9rem; }
+
+    /* Links úteis */
+    .useful { background: #fff; }
+    .useful-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
+    .useful h2 { margin: 18px 0; }
+    .useful p { color: var(--muted); }
+    .useful-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .useful-links a { padding: 17px 18px; border-radius: 5px; color: var(--ink); background: var(--paper); font-size: .82rem; font-weight: 800; text-decoration: none; transition: background .2s, color .2s; }
+    .useful-links a:hover { color: #fff; background: var(--teal); }
+
+    .footer { padding: 65px 0 25px; color: rgba(255,255,255,.72); background: #0c1822; }
+    .footer-grid { display: grid; grid-template-columns: 1.2fr .8fr 1fr; gap: 55px; padding-bottom: 45px; }
+    .footer-brand { color: #fff; font: 2rem var(--display); }
+    .footer-brand small { display: block; margin-top: 8px; color: rgba(255,255,255,.55); font: 700 .65rem var(--body); letter-spacing: .16em; text-transform: uppercase; }
+    .footer h4 { margin: 0 0 17px; color: #fff; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
+    .footer ul { margin: 0; padding: 0; list-style: none; }
+    .footer li + li { margin-top: 8px; }
+    .footer a { color: inherit; text-decoration: none; }
+    .footer a:hover { color: #fff; }
+    .footer-bottom { padding-top: 22px; color: rgba(255,255,255,.45); font-size: .72rem; }
+
+    @media (min-width: 900px) {
+      .hero::before, .focus::before { background-attachment: fixed; }
+    }
+    @media (max-width: 1000px) {
+      .menu-toggle { display: inline-grid; place-items: center; }
+      .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 15px 24px 25px; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper); box-shadow: 0 18px 25px rgba(20,35,49,.1); }
+      .header.open .nav { display: flex; }
+      .nav a { padding: 14px 0; }
+      .nav .nav-cta { margin-top: 10px; padding: 14px 18px; text-align: center; }
+      .about-grid, .focus-grid, .areas-layout, .location-grid, .contact-grid, .useful-grid { grid-template-columns: 1fr; }
+      .about-visual { min-height: 480px; }
+      .areas-layout { gap: 45px; }
+      .focus-grid { gap: 45px; }
+      .contact-grid { gap: 35px; }
+    }
+    @media (max-width: 720px) {
+      .container { width: min(var(--max), calc(100% - 34px)); }
+      .header-inner { min-height: 74px; }
+      .brand img { height: 49px; }
+      .hero { min-height: 690px; }
+      .hero::before { background-position: 58% center; }
+      .hero::after { background: linear-gradient(90deg, rgba(9,23,34,.9), rgba(9,23,34,.56)), linear-gradient(0deg, rgba(9,23,34,.5), transparent); }
+      .hero-content { padding: 95px 0 135px; }
+      .hero h1 { font-size: clamp(3.25rem, 15vw, 5rem); }
+      .hero-note { display: none; }
+      .intro-band { margin-top: -38px; }
+      .intro-card { grid-template-columns: 1fr; gap: 20px; }
+      .intro-card .btn { justify-self: start; }
+      .about-visual { min-height: 390px; }
+      .about-visual img { width: 91%; }
+      .about-stamp { width: 115px; height: 115px; top: 25px; }
+      .about-stamp strong { font-size: 1.8rem; }
+      .about-stamp small { font-size: .5rem; }
+      .focus-list, .areas-grid, .partners-grid, .useful-links { grid-template-columns: 1fr; }
+      .focus-item { min-height: 125px; }
+      .partner { grid-template-columns: 1fr; gap: 20px; }
+      .partner-photo, .partner-photo img { min-height: 420px; max-height: 520px; }
+      .parallax-quote { min-height: 360px; background-attachment: scroll; }
+      .map, .map iframe { min-height: 330px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+      .parallax-quote { background-attachment: scroll; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LegalService",
+    "name":"Silva & Iwanaga Sociedade de Advogados",
+    "url":"https://www.silvaeiwanaga.com.br/",
+    "telephone":"+55-11-4526-7725",
+    "email":"contato@silvaeiwanaga.com.br",
+    "address":{"@type":"PostalAddress","streetAddress":"R. Abilio Figueiredo, 92, sala 63","addressLocality":"Jundiaí","addressRegion":"SP","postalCode":"13208-140","addressCountry":"BR"}
+  }
+  </script>
+</head>
+<body>
+  <header class="header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Silva e Iwanaga, início">
+        <img src="images/logo-silva-iwanaga.png" alt="Silva & Iwanaga Sociedade de Advogados" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="brand-text">Silva &amp; Iwanaga<small>Sociedade de Advogados</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <a href="#escritorio">O escritório</a>
+        <a href="#imobiliario">Direito imobiliário</a>
+        <a href="#areas">Atuação</a>
+        <a href="#socios">Sócios</a>
+        <a href="#localizacao">Localização</a>
+        <a class="nav-cta" href="#contato">Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Silva &amp; Iwanaga Sociedade de Advogados</span>
+          <h1>Segurança jurídica para <em>seguir em frente.</em></h1>
+          <p>Experiência, estratégia e proximidade para orientar decisões, prevenir riscos e defender os interesses de pessoas e empresas.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">Converse com nossa equipe <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="#areas">Conheça nossa atuação</a>
+          </div>
+        </div>
+      </div>
+      <span class="hero-note">Jundiaí · São Paulo · Brasil</span>
+    </section>
+
+    <div class="intro-band">
+      <div class="container">
+        <div class="intro-card">
+          <div><span>Atuação jurídica com visão estratégica</span><h2>Mais clareza para decisões importantes.</h2><p>Atendimento próximo, análise cuidadosa e soluções jurídicas alinhadas à realidade de cada cliente.</p></div>
+          <a class="btn btn-primary" href="#contato">Fale com o escritório <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="escritorio">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">O escritório</span>
+          <h2>Conhecimento jurídico. Relações de confiança.</h2>
+          <p class="lead">Cada decisão merece atenção, responsabilidade e uma orientação jurídica construída com cuidado.</p>
+          <p>A Silva &amp; Iwanaga Sociedade de Advogados atua de forma preventiva e contenciosa, nas esferas administrativa e judicial, com atendimento pautado pela seriedade, competência e ética.</p>
+          <p>A experiência profissional, aliada ao uso de tecnologia e a uma estrutura de trabalho moderna, permite compreender as particularidades de cada demanda e buscar caminhos jurídicos consistentes.</p>
+          <a class="btn btn-primary" href="#socios">Conheça os sócios <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-visual">
+          <img src="images/hero-biblioteca.jpg" alt="Ambiente de biblioteca jurídica do escritório" loading="lazy">
+          <div class="about-stamp"><strong>+20</strong><small>anos de experiência jurídica combinada</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section focus" id="imobiliario">
+      <div class="container focus-grid">
+        <div class="focus-copy">
+          <span class="eyebrow">Uma atuação em destaque</span>
+          <h2>Direito imobiliário com visão de negócio.</h2>
+          <p>O mercado imobiliário exige decisões rápidas, contratos bem estruturados e atenção constante aos riscos. O escritório oferece suporte jurídico para operações e rotinas do setor, com foco especial nas necessidades de imobiliárias e seus gestores.</p>
+          <p>Uma atuação próxima e preventiva ajuda a trazer mais segurança para as relações comerciais e para o dia a dia da operação.</p>
+          <a class="btn btn-primary" href="https://wa.me/5511947251950?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20assessoria%20jur%C3%ADdica%20para%20o%20setor%20imobili%C3%A1rio." target="_blank" rel="noopener">Converse sobre assessoria imobiliária <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="focus-list">
+          <div class="focus-item"><b>Assessoria contínua</b><span>Acompanhamento jurídico para imobiliárias e suporte às demandas recorrentes da operação.</span></div>
+          <div class="focus-item"><b>Contratos</b><span>Elaboração, revisão e análise de contratos de compra, venda e locação.</span></div>
+          <div class="focus-item"><b>Prevenção de riscos</b><span>Análise documental, certidões e orientação para decisões mais seguras.</span></div>
+          <div class="focus-item"><b>Reforma tributária</b><span>Orientação jurídica sobre os impactos das mudanças tributárias no setor imobiliário.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section areas-section" id="areas">
+      <div class="container areas-layout">
+        <div class="section-head">
+          <span class="eyebrow">Como podemos ajudar</span>
+          <h2>Áreas de atuação</h2>
+          <p>Uma estrutura jurídica multidisciplinar para atender diferentes demandas, com uma visão integrada de cada situação.</p>
+        </div>
+        <div class="areas-grid">
+          <div class="area"><small>01</small><strong>Direito Imobiliário</strong></div>
+          <div class="area"><small>02</small><strong>Direito Empresarial</strong></div>
+          <div class="area"><small>03</small><strong>Direito Civil e Processual Civil</strong></div>
+          <div class="area"><small>04</small><strong>Contratos</strong></div>
+          <div class="area"><small>05</small><strong>Compliance</strong></div>
+          <div class="area"><small>06</small><strong>Família e Sucessões</strong></div>
+          <div class="area"><small>07</small><strong>Mediação, Conciliação e Arbitragem</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="socios">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Quem está à frente</span>
+          <h2>Experiência que inspira confiança.</h2>
+          <p>Atuação conduzida por profissionais com trajetórias e especialidades complementares.</p>
+        </div>
+        <div class="partners-grid">
+          <article class="partner">
+            <div class="partner-photo"><img src="images/socio-gilmar.jpg" alt="Gilmar Cristiano da Silva" loading="lazy"></div>
+            <div><h3>Gilmar Cristiano da Silva</h3><p class="role">Sócio-administrador · Advogado desde 2005</p><p>Atua nas áreas do Direito Civil e Processual Civil, com ênfase em Direito Empresarial e Compliance. É pós-graduado em Direito Societário e Compliance pela EPD, mestrando em Direito nas Relações Internacionais Mercosul pela UDE, em Montevidéu, mediador e conciliador pelo CNJ, perito grafotécnico e técnico contábil.</p></div>
+          </article>
+          <article class="partner">
+            <div class="partner-photo"><img src="images/socio-marco.jpg" alt="Marco Antonio Castanho Iwanaga" loading="lazy"></div>
+            <div><h3>Marco Antonio Castanho Iwanaga</h3><p class="role">Sócio · Advogado desde 2019</p><p>Atua nas áreas do Direito Civil e Processual, com ênfase em Direito Imobiliário. É pós-graduado em Direito Imobiliário pela EPD, com atuação voltada também às necessidades jurídicas de empresas e profissionais do mercado imobiliário.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="parallax-quote" aria-label="Compromisso do escritório">
+      <div><blockquote>“A melhor decisão começa com informação, estratégia e confiança.”</blockquote><p>Silva &amp; Iwanaga Sociedade de Advogados</p></div>
+    </section>
+
+    <section class="section" id="localizacao">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Estamos por perto</span><h2>Visite nosso escritório.</h2><p>Estamos em uma localização central de Jundiaí, prontos para receber você.</p></div>
+        <div class="location-grid">
+          <div class="location-card">
+            <span class="eyebrow">Jundiaí · SP</span>
+            <h3>Silva &amp; Iwanaga Sociedade de Advogados</h3>
+            <p class="detail"><small>Endereço</small>R. Abilio Figueiredo, 92, sala 63<br>Anhangabaú, Jundiaí - SP<br>CEP 13.208-140</p>
+            <p class="detail"><small>Telefone</small><a href="tel:+551145267725">(11) 4526-7725</a></p>
+            <p class="detail"><small>E-mail</small><a href="mailto:contato@silvaeiwanaga.com.br">contato@silvaeiwanaga.com.br</a></p>
+            <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Abilio+Figueiredo,+92,+Jundia%C3%AD+-+SP" target="_blank" rel="noopener">Como chegar <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map"><iframe title="Mapa da localização do escritório em Jundiaí" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+Abilio+Figueiredo,+92,+Jundia%C3%AD+-+SP,+13208-140&amp;output=embed"></iframe></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Vamos conversar</span>
+          <h2>Conte com orientação jurídica para o próximo passo.</h2>
+          <p>Entre em contato para apresentar sua necessidade. Nossa equipe poderá direcionar o atendimento e explicar os próximos passos.</p>
+          <div class="contact-details">
+            <div><strong>Telefone</strong><br><a href="tel:+551145267725">(11) 4526-7725</a> · <a href="tel:+5511947251950">(11) 94725-1950</a></div>
+            <div><strong>E-mail</strong><br><a href="mailto:contato@silvaeiwanaga.com.br">contato@silvaeiwanaga.com.br</a></div>
+          </div>
+        </div>
+        <div class="contact-box">
+          <h3>Fale diretamente com nossa equipe.</h3>
+          <p>Se preferir, envie uma mensagem pelo WhatsApp. Basta clicar no botão abaixo para iniciar a conversa.</p>
+          <a class="btn btn-primary" href="https://wa.me/5511947251950?text=Ol%C3%A1%2C%20acessei%20o%20site%20da%20Silva%20%26%20Iwanaga%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Iniciar conversa no WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section useful" id="links-uteis">
+      <div class="container useful-grid">
+        <div><span class="eyebrow">Acesso rápido</span><h2>Links úteis.</h2><p>Atalhos para alguns dos principais órgãos e tribunais do sistema de Justiça.</p></div>
+        <div class="useful-links">
+          <a href="https://www.tjsp.jus.br/" target="_blank" rel="noopener">Tribunal de Justiça de São Paulo ↗</a>
+          <a href="https://www.trf3.jus.br/" target="_blank" rel="noopener">Tribunal Regional Federal da 3ª Região ↗</a>
+          <a href="https://www.stj.jus.br/" target="_blank" rel="noopener">Superior Tribunal de Justiça ↗</a>
+          <a href="https://portal.stf.jus.br/" target="_blank" rel="noopener">Supremo Tribunal Federal ↗</a>
+          <a href="https://trt15.jus.br/" target="_blank" rel="noopener">Tribunal Regional do Trabalho da 15ª Região ↗</a>
+          <a href="https://www.cnj.jus.br/" target="_blank" rel="noopener">Conselho Nacional de Justiça ↗</a>
+          <a href="https://www.oabsp.org.br/" target="_blank" rel="noopener">OAB São Paulo ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">Silva &amp; Iwanaga<small>Sociedade de Advogados</small></div>
+        <div><h4>Navegação</h4><ul><li><a href="#escritorio">O escritório</a></li><li><a href="#imobiliario">Direito imobiliário</a></li><li><a href="#areas">Áreas de atuação</a></li><li><a href="#socios">Sócios</a></li><li><a href="#contato">Contato</a></li></ul></div>
+        <div><h4>Contato</h4><address>R. Abilio Figueiredo, 92, sala 63<br>Anhangabaú, Jundiaí - SP, CEP 13.208-140<br><a href="tel:+551145267725">(11) 4526-7725</a><br><a href="mailto:contato@silvaeiwanaga.com.br">contato@silvaeiwanaga.com.br</a></address></div>
+      </div>
+      <div class="footer-bottom">Silva &amp; Iwanaga Sociedade de Advogados · Registro OAB/SP nº 16272 · Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.querySelector('.header');
+    const menuButton = document.querySelector('.menu-toggle');
+    menuButton.addEventListener('click', () => {
+      const isOpen = header.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+    document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => {
+      header.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Abrir menu');
+      menuButton.textContent = '☰';
+    }));
+  </script>
+</body>
+</html>
