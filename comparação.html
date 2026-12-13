@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silva & Iwanaga | Evolução Digital</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101114;
+    color: #fff;
+    height: 100vh;
+    overflow: hidden;
+}
+
+header {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background: #17191d;
+    border-bottom: 1px solid #303238;
+}
+
+.brand {
+    font-size: 17px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.brand span {
+    color: #b99b6a;
+}
+
+.subtitle {
+    font-size: 11px;
+    color: #92949b;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.header-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #b99b6a;
+    border: 1px solid #66563e;
+    padding: 9px 13px;
+}
+
+main {
+    height: calc(100vh - 76px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: #303238;
+}
+
+.panel {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: #202226;
+}
+
+.panel-header {
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    background: #202226;
+    border-bottom: 1px solid #383a40;
+}
+
+.panel-title {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.old .panel-title {
+    color: #a5a5a5;
+}
+
+.new .panel-title {
+    color: #c6a875;
+}
+
+.panel-label {
+    font-size: 10px;
+    color: #8b8d94;
+    margin-top: 4px;
+}
+
+.panel-action {
+    color: #c6a875;
+    text-decoration: none;
+    font-size: 11px;
+    border: 1px solid #55504a;
+    padding: 9px 12px;
+    transition: .2s;
+}
+
+.panel-action:hover {
+    background: #c6a875;
+    color: #17191d;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: #fff;
+    flex: 1;
+}
+
+@media (max-width: 700px) {
+    body {
+        height: auto;
+        overflow: auto;
+    }
+
+    header {
+        height: 65px;
+        padding: 0 15px;
+    }
+
+    .brand {
+        font-size: 13px;
+    }
+
+    .header-tag {
+        font-size: 8px;
+    }
+
+    main {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px;
+        background: #101114;
+    }
+
+    .panel {
+        height: 75vh;
+        min-height: 500px;
+        border: 1px solid #383a40;
+    }
+
+    .panel-header {
+        padding: 0 12px;
+    }
+
+    .panel-title {
+        font-size: 10px;
+    }
+
+    .panel-action {
+        font-size: 9px;
+        padding: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div class="brand">SILVA <span>&</span> IWANAGA</div>
+        <div class="subtitle">EVOLUÇÃO DIGITAL</div>
+    </div>
+
+    <div class="header-tag">ANTES & DEPOIS</div>
+</header>
+
+<main>
+
+    <section class="panel old">
+        <div class="panel-header">
+            <div>
+                <div class="panel-title">01 / VERSÃO ORIGINAL</div>
+                <div class="panel-label">Site anterior</div>
+            </div>
+
+            <a class="panel-action"
+               href="http://www.silvaeiwanaga.com.br/"
+               target="_blank">
+                ABRIR SITE ↗
+            </a>
+        </div>
+
+        <iframe
+            src="http://www.silvaeiwanaga.com.br/"
+            title="Site original Silva e Iwanaga">
+        </iframe>
+    </section>
+
+    <section class="panel new">
+        <div class="panel-header">
+            <div>
+                <div class="panel-title">02 / NOVA VERSÃO</div>
+                <div class="panel-label">Nova experiência digital</div>
+            </div>
+
+            <a class="panel-action"
+               href="https://rafaeloliveirarso.github.io/modelo_site/"
+               target="_blank">
+                ABRIR SITE ↗
+            </a>
+        </div>
+
+        <iframe
+            src="https://rafaeloliveirarso.github.io/modelo_site/"
+            title="Novo site Silva e Iwanaga">
+        </iframe>
+    </section>
+
+</main>
+
+</body>
+</html>
